@@ -14,6 +14,7 @@
 | [0136-single-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -24,6 +25,7 @@
 | [0001-two-sum](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -49,6 +51,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -58,8 +61,10 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
