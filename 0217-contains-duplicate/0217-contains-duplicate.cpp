@@ -4,10 +4,10 @@ public:
         int n=nums.size();
         unordered_map<int,int> mp;
         for(auto n:nums){
-            mp[n]++;
-        }
-        for(auto it:mp){
-            if(it.second>1)return true;
+            if(mp.find(n)==mp.end()){
+                mp[n]++;
+            }
+            else return true;
         }
         return false;
     }
