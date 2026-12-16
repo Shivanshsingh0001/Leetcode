@@ -1,19 +1,15 @@
 class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& nums) {
-        int n=nums.size();
-        vector<int> arr(n,0);
-        int o=1,e=0;
-        for(int i=0;i<n;i++){
-            if(nums[i]%2==0){
-                arr[e]=nums[i];
-                e+=2;
-            }
-            else{
-                arr[o]=nums[i];
-                o+=2;
+        int i = 0; int j = 1; int n = nums.size();
+        while (i < n && j < n) {
+            if(nums[i] % 2 == 0) i+=2;
+            else if (nums[j] % 2 == 1) j+=2;
+            else {
+                (swap(nums[i], nums[j]));
+                i+=2, j+=2;
             }
         }
-        return arr;
+        return nums;
     }
 };
