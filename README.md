@@ -41,6 +41,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
 ## Binary Search
@@ -109,4 +110,12 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
