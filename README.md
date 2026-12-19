@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [1446-consecutive-characters](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1446-consecutive-characters) |
 ## Array
 |  |
@@ -44,6 +45,7 @@
 | [0002-add-two-numbers](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 ## Binary Search
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshsingh0001/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
 |  |
