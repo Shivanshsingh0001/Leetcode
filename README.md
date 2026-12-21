@@ -12,6 +12,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
+| [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -110,6 +111,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshsingh0001/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
@@ -128,5 +130,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
