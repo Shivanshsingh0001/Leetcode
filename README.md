@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -54,6 +55,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0283-move-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0283-move-zeroes) |
