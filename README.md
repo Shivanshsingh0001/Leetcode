@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [1446-consecutive-characters](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1446-consecutive-characters) |
 ## Array
@@ -61,6 +62,7 @@
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
