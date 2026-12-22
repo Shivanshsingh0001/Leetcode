@@ -15,6 +15,7 @@
 | [0001-two-sum](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
@@ -63,6 +64,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0125-valid-palindrome) |
@@ -141,9 +143,18 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
