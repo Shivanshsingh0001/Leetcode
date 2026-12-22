@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
 | [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -60,6 +61,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -140,4 +142,8 @@
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
