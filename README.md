@@ -8,6 +8,7 @@
 | [0125-valid-palindrome](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [1446-consecutive-characters](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1446-consecutive-characters) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Array
 |  |
 | ------- |
@@ -115,6 +116,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshsingh0001/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
 |  |
@@ -134,4 +136,8 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0073-set-matrix-zeroes) |
+## Stack
+|  |
+| ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
