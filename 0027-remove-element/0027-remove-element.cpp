@@ -1,18 +1,13 @@
 class Solution {
 public:
     int removeElement(vector<int>& nums, int val) {
-        int n = nums.size();
-        int i = 0;
-        while (i < n) {
-            if (nums[i] == val) {
-                for (int j = i; j < n - 1; j++) {
-                    nums[j] = nums[j + 1];
-                }
-                n--; // Shrink active array size; do not increment i so we re-check nums[i]
-            } else {
-                i++;
+        int k = 0; // Write pointer for elements != val
+        for (int i = 0; i < nums.size(); i++) {
+            if (nums[i] != val) {
+                nums[k] = nums[i];
+                k++;
             }
         }
-        return n;
+        return k;
     }
 };
