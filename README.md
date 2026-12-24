@@ -55,6 +55,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 ## Binary Search
@@ -127,6 +128,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0412-fizz-buzz) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivanshsingh0001/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shivanshsingh0001/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -165,4 +167,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0042-trapping-rain-water) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Shivanshsingh0001/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
